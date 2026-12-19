@@ -1,5 +1,7 @@
 # Video Bitrate and File Size Calculator
 
+[![CI](https://github.com/arghhub666/video-bitrate-and-file-size-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/video-bitrate-and-file-size-calculator/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Agensi](https://img.shields.io/badge/Agensi-free_skill-7c3aed)](https://agensi.io/skills/video-bitrate-and-file-size-calculator)
+
 A free AI-agent skill for creators who export and upload video.
 
 Most export surprises come from one skipped calculation. Bitrate is
@@ -36,3 +38,18 @@ encoded two-pass to land on the target.
 ## Get the skill
 
 Free on Agensi: https://agensi.io/skills/video-bitrate-and-file-size-calculator
+
+## What's inside
+
+This repository contains the complete free skill package:
+
+- `SKILL.md`
+- `scripts/bitrate.py`
+- `LICENSE` - MIT License
+- `.github/workflows/ci.yml` - automated checks that run on every push
+
+The same skill is also listed for free on Agensi: https://agensi.io/skills/video-bitrate-and-file-size-calculator
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 ARGH.
